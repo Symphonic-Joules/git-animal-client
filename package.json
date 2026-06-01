@@ -19,7 +19,7 @@
     "husky": "^9.0.11",
     "lint-staged": "^15.2.2",
     "prettier": "*",
-    "turbo": "^2.0.4",
+    "turbo": "^2.9.14",
     "typescript": "*"
   },
   "resolutions": {
